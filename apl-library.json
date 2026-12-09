@@ -1,20 +1,20 @@
 {
-  "name": "spectree",
-  "package": "spectree",
-  "version": "1.0.0",
-  "title": "مكتبة spectree — مكتبة spectree للغة APL للغة APL",
-  "description": "مكتبة spectree للغة APL. كلمات عربية للغة APL تلف حزمة spectree.",
-  "entry": "spectree_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "spectree"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "spectree"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-spectree"
+ "name": "spectree",
+ "package": "spectree",
+ "version": "1.0.0",
+ "title": "مكتبة spectree للغة APL",
+ "description": "مكتبة spectree للغة APL. كلمات عربية للغة APL تلف حزمة spectree.",
+ "entry": "spectree_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "spectree"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "spectree"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-spectree"
 }
